@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>We want to hear from YOU!</title>
+    <script src="js/inquiry.js" defer></script>
+  </head>
+  <body>
+    <form>
+      
+      <div>
+        <label for="comments">Any Comments?</label><br />
+        <textarea id="comments" name="comments" rows="4" cols="40" ></textarea>
+      </div>
+      <br />
+
+      <div>
+        <lable for="flavor">Favorite coffee flavor:</lable>
+        <select id="flavor" name="flavor" required>
+          <option value="">--Select coffee flavor--</option>
+          <option value="chocolate">Pumkin spice</option>
+          <option value="vanilla">Vanilla</option>
+          <option value="strawberry">Moca</option>
+        </select>
+      </div>
+      <br />
+
+      <p>Asking for a friend👉🏾👈🏾</p>
+      <div>
+        <input type="radio" id="coffee" name="coffee-team" value="coffee" />
+        <label for="coffee">
+          Are you interested in ordering coffee with us?</label
+        >
+      </div>
+
+      <div>
+        <input type="radio" id="team" name="coffee-team" value="team" />
+        <label for="team"> Are you interested in joining our team?</label>
+      </div>
+      <br />
+
+      <div>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </body>
+</html>
