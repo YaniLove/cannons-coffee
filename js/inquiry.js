@@ -9,7 +9,7 @@ function onFormSubmit(event) {
 
   form.reset();
 
-  let sentence = `Thank you ${dataObject.name}! We appreciate your interest in  ${dataObject.coffeeTeam}. Your favorite coffee flavor is ${dataObject.flavor} and your comments are ${dataObject.comments}. We will soon contact you at ${dataObject.email} or ${dataObject.number}.`;
+  let sentence = `Thank you ${dataObject.name}! We appreciate your interest in  ${dataObject.coffeeOrTeam}. Your favorite coffee flavor is ${dataObject.flavor} and your comments are ${dataObject.comments}. We will soon contact you at ${dataObject.email} or ${dataObject.number}.`;
   console.log(dataObject, sentence);
   
   const container = document.querySelector(".container");
