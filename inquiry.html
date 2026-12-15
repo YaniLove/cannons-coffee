@@ -9,6 +9,43 @@
   <body>
     <form>
       <div>
+        <lable for="name">Your Name:</lable>
+        <input
+          id="name"
+          type="text"
+          name="name"
+          placeholder="name"
+          autocomplete="name"
+        />
+      </div>
+      <br />
+
+      <div>
+        <label for="email">Email: </label>
+        <input
+          type="mail"
+          name="email"
+          id="email"
+          placeholder="Ex:96Code@gmail.com"
+          required
+          autocomplete="email"
+        />
+      </div>
+      <br />
+
+      <div>
+        <label for="number">Phone number: </label>
+        <input
+          type="tel"
+          name="number"
+          id="number"
+          placeholder="(012)345-6789"
+          required
+          autocomplete="number"
+        />
+      </div>
+      <br />
+      <div>
         <label for="comments">Any Comments?</label><br />
         <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
       </div>
@@ -38,7 +75,8 @@
         <label for="team"> Are you interested in joining our team?</label>
       </div>
       <br />
-
+      
+<div class="container"></div>
       <div>
         <button type="submit">Submit</button>
       </div>
