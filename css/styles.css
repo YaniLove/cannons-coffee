@@ -28,6 +28,9 @@ h1 {
   margin: 0 auto;
   color: var(--white);
 }
+.login-h1 {
+  color: #000000;
+}
 
 h2 {
   font-size: 3rem;

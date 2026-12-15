@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Login</title>
-    <script src="js/inquiry.js" defer></script>
+    <script src="js/login.js" defer></script>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
@@ -28,16 +28,15 @@
         </nav>
       </header>
     <form>
-      <div>
-        <h1> ☕️☕️☕️</h1>
+      <div class="login-h1">
+        <h1> Login ☕️</h1>
 
-        <lable for="name">Your Name:</lable>
+        <label for="userName">Your Name:</label>
         <input
-          id="name"
+          id="userName"
           type="text"
-          name="name"
+          name="userName"
           placeholder="name"
-          autocomplete="name"
         />
       </div>
       <br />
@@ -45,7 +44,7 @@
       <div>
         <label for="email">Email: </label>
         <input
-          type="mail"
+          type="email"
           name="email"
           id="email"
           placeholder="Ex:96Code@gmail.com"
@@ -58,7 +57,7 @@
       <div>
         <label for="password">Password: </label>
         <input
-          type="text"
+          type="password"
           name="password"
           id="password"
           required
@@ -68,6 +67,7 @@
       <div>
         <button type="submit">Submit</button>
       </div>
+      <div class="loginContainer"></div>
     </form>
      <footer>
         <img
